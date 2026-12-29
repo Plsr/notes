@@ -6,7 +6,7 @@ Notes on articles I've read. After reading something, I dictate my thoughts as a
 
 In the order I read them, oldest first.
 
-_Nothing here yet._
+- 2026-12-28: [AI in 2050: three obsessions and a utopia](articles/ai-in-2050-three-obsessions-and-a-utopia.md) by Bernhard Schölkopf
 
 <!-- One line per article:
 - 2026-01-31: [Article title](articles/article-title.md) by Author
