@@ -6,7 +6,7 @@ Notes on articles I've read. After reading something, I dictate my thoughts as a
 
 In the order I read them, oldest first.
 
-_Nothing here yet._
+- 2026-12-29: [We are entering the software singularity](articles/we-are-entering-the-software-singularity.md) by Boris Cherny
 
 <!-- One line per article:
 - 2026-01-31: [Article title](articles/article-title.md) by Author
